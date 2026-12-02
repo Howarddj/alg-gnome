@@ -43,7 +43,7 @@ iwd
 jfsutils
 lftp
 linux
-linux-atm
+linux-headers
 linux-firmware
 livecd-sounds
 lsscsi
